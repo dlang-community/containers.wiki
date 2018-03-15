@@ -40,5 +40,5 @@
 |removeBack|Y|Y|N|N|N|N|N|N|N|N|N|
 |removeFront|Y|N|N|N|N|N|N|N|N|N|N|
 |reserve|Y|Y|N|N|N|N|N|N|N|N|N|
-|upperBond|N|N|N|N|N|N|N|N|N|Y|N|
+|upperBound|N|N|N|N|N|N|N|N|N|Y|N|
 |values|N|N|Y|N|N|N|N|N|Y|N|N|
